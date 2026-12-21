@@ -1,10 +1,12 @@
 ![Pascal Factory by Beer_Gut_Boomer](assets/pascal_factory_hero_banner.png)
 
 <p align="center">
-  <a href="https://github.com/Hypo30285/Pascal-Factory"><img src="https://img.shields.io/badge/Flagship-Pascal_Factory-00E5A0?style=for-the-badge&logo=github&logoColor=000" alt="Pascal Factory"></a>
+  <a href="https://huggingface.co/spaces/Beer-Gut-Boomer/Pascal-sm61-Architecture-Guide"><img src="https://img.shields.io/badge/Flagship-Pascal_Factory-00E5A0?style=for-the-badge&logo=github&logoColor=000" alt="Pascal Factory"></a>
   <a href="https://huggingface.co/Beer-Gut-Boomer"><img src="https://img.shields.io/badge/Hugging_Face-Beer--Gut--Boomer-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Hugging Face"></a>
   <a href="https://hypo30285.github.io/pascal-factory-monitor/"><img src="https://img.shields.io/badge/Live_Monitor-Read--Only-38BDF8?style=for-the-badge&logo=githubpages&logoColor=000" alt="Live Cloud Monitor"></a>
   <a href="https://huggingface.co/spaces/Beer-Gut-Boomer/Pascal-sm61-Architecture-Guide"><img src="https://img.shields.io/badge/HF_Space-sm__61_Hub-C084FC?style=for-the-badge&logo=huggingface&logoColor=000" alt="Architecture Guide Space"></a>
+  <a href="https://beer-gut-boomer-pascal-sm61-architecture-guide.static.hf.space/economics.html"><img src="https://img.shields.io/badge/Economic_Study-$1_Burst_vs_$3K_Server-00E5A0?style=for-the-badge" alt="Economic Study"></a>
+  <a href="https://beer-gut-boomer-pascal-sm61-architecture-guide.static.hf.space/philosophy.html"><img src="https://img.shields.io/badge/Philosophy_Paper-Read_Online-38BDF8?style=for-the-badge" alt="Philosophy Paper"></a>
 </p>
 
 <p align="center">
@@ -40,7 +42,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="assets/gp102_race_icon.png" width="22" align="absmiddle"> <a href="https://github.com/Hypo30285/Pascal-Factory">Pascal-Factory</a></h3>
+      <h3><img src="assets/gp102_race_icon.png" width="22" align="absmiddle"> <a href="https://huggingface.co/spaces/Beer-Gut-Boomer/Pascal-sm61-Architecture-Guide">Pascal-Factory</a></h3>
       Flagship unified C++17 / CUDA 12.9 (<code>sm_61</code>) inference core, Ed25519-signed plugins, bare-C supervisor, Quantization Foundry, R&amp;D Kernel Studio &amp; Cloud Suite (<code>AGPL-3.0</code>).
       <br><br>
       <h3><img src="assets/gp102_race_icon.png" width="22" align="absmiddle"> <a href="https://hypo30285.github.io/pascal-factory-monitor/">Cloud Adaptation Monitor</a></h3>
